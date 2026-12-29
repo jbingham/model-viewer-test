@@ -1,0 +1,38 @@
+{
+  "title": "Open Reach",
+  "camera": {
+    "orbit": "30deg 88.5deg 23.1m",
+    "target": "-0.5m 3.2m 3.5m",
+    "fieldOfView": "38deg",
+    "maxOrbit": "auto auto 120m"
+  },
+  "viewer": {
+    "toneMapping": "aces",
+    "exposure": "auto",
+    "exposureMin": 0.85,
+    "exposureMax": 1.4,
+    "exposureSpeed": 1.8,
+    "bloom": 0.28,
+    "bloomThreshold": 0.96,
+    "bloomRadius": 0.35,
+    "shadowMaps": "auto",
+    "shadowMapSize": 4096,
+    "shadowIntensity": 0.88,
+    "shadowSoftness": 0.72,
+    "maxActiveLocalLights": 44,
+    "ambientOcclusion": "gtao",
+    "ambientOcclusionIntensity": 0.75,
+    "ambientOcclusionRadius": 0.65,
+    "ambientOcclusionQuality": "medium",
+    "daylightLamps": "auto",
+    "sky": "atmospheric",
+    "skyClouds": 0.35,
+    "iblNeutrality": 0.85,
+    "maxFieldOfView": "60deg",
+    "solar": {
+      "latitude": 37.8,
+      "longitude": -120.0,
+      "northYawDeg": 116.15
+    }
+  }
+}
